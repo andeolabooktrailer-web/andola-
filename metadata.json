@@ -1,0 +1,6 @@
+{
+  "name": "ANDEOLA Studio",
+  "description": "Professional video editing, scriptwriting, motion graphics, and cinematic visual storytelling studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
